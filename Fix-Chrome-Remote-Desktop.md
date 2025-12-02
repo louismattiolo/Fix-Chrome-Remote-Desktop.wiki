@@ -4,21 +4,32 @@ On Ubuntu/Kali, Chrome Remote Desktop does not start a proper desktop environmen
 
 
 ## **Installer:**
-Run as sudo 
 
 **[install_crd_ubuntu.sh](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/blob/main/install_crd_ubuntu.sh)**
 
 **[install_crd_kali.sh](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/blob/main/install_crd_kali.sh)**
 
 
-I created a installer script you can run on your VM to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before in which case jump to here before proceeding **[Purge/Reinstall](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/wiki/Fix-Chrome-Remote-Desktop#41-purge--reinstall-crd-cleanly-only-if-broken)** After you purge then use the installer to reinstall. 
+I created a installer script you can run on your VM to easily fix this issue. The installer will download the latest release of chrome remote desktop and set up the correct configurations/dependencies for the environment. You will then need to go to Chrome Remote Desktop and get the ssh command [here](https://remotedesktop.google.com/headless). After that make sure to LOG OUT of the computer and then go to chrome remote desktop to launch. 
 
-MAKE SURE TO REMOVE EXISTING CONNECTION ON CHROME REMOTE DESKTOP FIRST 
+## How to use:
 
-MAKE SURE YOU ARE LOGGED OUT OF PROXMOX VM BEFORE LOGGING INTO CHROME REMOTE DESKTOP WILL NOT WORK IF YOU DON'T
+### 1.) If you have used Chrome Remote Desktop before you will need to Purge the old install first and make sure the connection is removed in chrome remote desktop. **[Purge](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/wiki/Fix-Chrome-Remote-Desktop#41-purge--reinstall-crd-cleanly-only-if-broken)**
+
+### 2.) After download the installer and run it as sudo 
+```bash
+sudo bash ./install_crd_ubuntu.sh
+```
+
+### 3.) Go to [https://remotedesktop.google.com/headless](https://remotedesktop.google.com/headless) to complete the setup. Skip the step to download the installer as you just installed it. Grab the ssh command it gives you and paste into the terminal. Set a PIN and the setup is now complete 
+
+### 4.) **MAKE SURE YOU ARE LOGGED OUT OF PROXMOX VM BEFORE LOGGING INTO CHROME REMOTE DESKTOP WILL NOT WORK IF YOU DON'T**
 
 
 ***
+<br>
+<br>
+<br>
 
 ## MANUAL FIX
 
