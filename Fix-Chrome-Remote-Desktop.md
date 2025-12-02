@@ -1,28 +1,19 @@
+# WORKING SOLUTION
+
 On Ubuntu/Kali, Chrome Remote Desktop does not start a proper desktop environment by default. It boots into a broken Wayland/X11 hybrid or tries to launch GNOME in a restricted session, which fails silently. This is what causes the black screens, disconnection or just crashing.
 
------------------------------------------------------------------------------------------------------------------------------------------------------------
-## WORKING SOLUTION
+
+## **Installer:**
+
+**[install_crd_ubuntu.sh](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/blob/main/install_crd_ubuntu.sh)**
+
+**[install_crd_kali.sh](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/blob/main/install_crd_kali.sh)**
 
 
-I created a bash script you can run on your vm to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before you may need to jump here 
+I created a installer script you can run on your VM to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before in which case jump to here before proceeding **[Purge/Reinstall](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/wiki/Fix-Chrome-Remote-Desktop#41-purge--reinstall-crd-cleanly-only-if-broken)**
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+***
 
 ## MANUAL FIX
 
@@ -67,7 +58,7 @@ sudo chown $USER:$USER ~/.chrome-remote-desktop-session
 sudo systemctl restart chrome-remote-desktop@$USER
 ```
 
-### 4.1 Purge + reinstall CRD cleanly (ONLY IF BROKEN)
+### _**4.1 Purge + reinstall CRD cleanly (ONLY IF BROKEN)**_
 <details>
 <summary>Click to expand</summary>
 
