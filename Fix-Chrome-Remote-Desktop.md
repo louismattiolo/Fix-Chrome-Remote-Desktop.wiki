@@ -78,6 +78,7 @@ sudo systemctl restart chrome-remote-desktop@$USER
 <details>
 <summary>Click to expand</summary>
 
+Purge
 ```bash
 sudo systemctl stop chrome-remote-desktop@champuser.service
 sudo apt purge chrome-remote-desktop
