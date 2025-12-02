@@ -4,13 +4,18 @@ On Ubuntu/Kali, Chrome Remote Desktop does not start a proper desktop environmen
 
 
 ## **Installer:**
+Run as sudo 
 
 **[install_crd_ubuntu.sh](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/blob/main/install_crd_ubuntu.sh)**
 
 **[install_crd_kali.sh](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/blob/main/install_crd_kali.sh)**
 
 
-I created a installer script you can run on your VM to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before in which case jump to here before proceeding **[Purge/Reinstall](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/wiki/Fix-Chrome-Remote-Desktop#41-purge--reinstall-crd-cleanly-only-if-broken)**
+I created a installer script you can run on your VM to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before in which case jump to here before proceeding **[Purge/Reinstall](https://github.com/louismattiolo/Fix-Chrome-Remote-Desktop/wiki/Fix-Chrome-Remote-Desktop#41-purge--reinstall-crd-cleanly-only-if-broken)** After you purge then use the installer to reinstall. 
+
+MAKE SURE TO REMOVE EXISTING CONNECTION ON CHROME REMOTE DESKTOP FIRST 
+
+MAKE SURE YOU ARE LOGGED OUT OF PROXMOX VM BEFORE LOGGING INTO CHROME REMOTE DESKTOP WILL NOT WORK IF YOU DON'T
 
 
 ***
@@ -69,7 +74,7 @@ rm -rf ~/.config/chrome-remote-desktop
 sudo reboot
 ```
 
-Then reinstall:
+Then reinstall (IF USING INSTALLER THEN DO NOT REINSTALL: 
 ```bash
 wget https://dl.google.com/linux/direct/chrome-remote-desktop_current_amd64.deb
 sudo apt install ./chrome-remote-desktop_current_amd64.deb -y
@@ -77,8 +82,6 @@ sudo apt install ./chrome-remote-desktop_current_amd64.deb -y
 > common fix because CRD often breaks after GNOME/Wayland upgrades.
 
 </details>
-
-
 
 ### 5. Re-Register CRD host (if needed)
 
