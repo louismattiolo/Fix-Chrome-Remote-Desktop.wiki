@@ -4,7 +4,7 @@ On Ubuntu/Kali, Chrome Remote Desktop does not start a proper desktop environmen
 ## WORKING SOLUTION
 
 
-I created a bash script you can run on your vm to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before you may need to 
+I created a bash script you can run on your vm to easily fix this issue. It might not work if you have tried setting up Chrome Remote Desktop before you may need to jump here 
 
 
 
@@ -67,9 +67,9 @@ sudo chown $USER:$USER ~/.chrome-remote-desktop-session
 sudo systemctl restart chrome-remote-desktop@$USER
 ```
 
-
+### 4.1 Purge + reinstall CRD cleanly (ONLY IF BROKEN)
 <details>
-<summary><h3>(If/When broken) Purged + reinstalled CRD cleanly</h3></summary>
+<summary>Click to expand</summary>
 
 ```bash
 sudo systemctl stop chrome-remote-desktop@champuser.service
